@@ -35,11 +35,9 @@
 adb shell "su -c '/data/local/tmp/frida-server &'"
 
 # 2.电脑端验证连接
-
 frida-ps -U
 
-\# 3.脚本注入
-
+# 3.脚本注入
 frida -U -f com.ss.android.ugc.aweme -l dy_bypass_ssl_verify.js --runtime=v8
 ```
 
